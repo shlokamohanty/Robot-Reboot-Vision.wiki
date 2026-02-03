@@ -1,3 +1,18 @@
+## Notes from Readings
+
+The Automatons of Yesteryear
+* Idea of human needing to play god and create a man from metal parts stretches back to da Vinci's "mechanical knight"
+* Early robots were designed to perform crowd pleasing tricks.
+* The unbounded imagination and deluded thinking of early robot makers, believing in the possibility of the technology of their time, laid the groundwork for today's research
+
+Are We Automating Racism?
+* Lack of concern for how the past shapes the present
+* Are design processes impacting much more consequential technologies?
+* There are systemic issues in the process of design
+* How does a machine know what is salient?
+* Human subjectivity is imbedded right into the data itself
+* Are you only accountable to your clients or also the larger body politic?
+
 ## Build a custom POV of a BOT that uses Digital Imaging Processing.
 
 In the class, we saw how the two LDR voltage divider circuit. I wanted to use that and try and build a camera. I wanted to use multiple LDRs to build the camera, but, instead I decided to use two LDRs, making it into a crude 2 pixel camera which acts as a POV of a BOT that uses digital imaging processing. I specially wanted to have the colors in grayscale, so whatever values that I got from the LDR, I mapped it to (0, 255). 
