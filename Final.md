@@ -8,7 +8,10 @@ I used an oscilloscope and interchanged an LED and an IR emitter photodiode, and
 
 ![IMG_9769](https://github.com/user-attachments/assets/22773b22-5786-40ed-9e46-5f49fa20b364)
 
+Then I found this 3D model online, https://www.thingiverse.com/thing:3106990 , and I used the 3D printer in the shop to make multiple iterations of the ladybug which fits best with the circuit. I had to 3D print simultaneously before I even finished soldering my circuits because I was running short on time and depending on the size of the ladybugs, the 3D prints took about 2 to 4 hours each and you can only make one print at a time with the 3D printers at the Shop.
+
 ![IMG_9766](https://github.com/user-attachments/assets/c573ef2f-80f0-4da1-9540-d54de02b104f)
+
 
 ![IMG_9763](https://github.com/user-attachments/assets/38c24fb5-d4c9-4737-a076-0fc5c643014b)
 ![IMG_9762](https://github.com/user-attachments/assets/b309aefe-a6b2-4be8-af24-51bd87af8bcb)
