@@ -20,3 +20,5 @@ The initial idea was that the Haptic motors would be used to move the bugs aroun
 ![IMG_9763](https://github.com/user-attachments/assets/38c24fb5-d4c9-4737-a076-0fc5c643014b)
 ![IMG_9762](https://github.com/user-attachments/assets/b309aefe-a6b2-4be8-af24-51bd87af8bcb)
 ![IMG_9767](https://github.com/user-attachments/assets/3a366138-0704-4a17-83d2-e2c530f4fef8)
+
+[Youtube Documentation](https://youtu.be/Yu10kUXxr48)
