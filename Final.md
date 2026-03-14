@@ -14,6 +14,123 @@ Then I found this 3D model online, https://www.thingiverse.com/thing:3106990 , a
 
 After figuring out the communication between IR emitter photodiode and IR receiver photodiode, I started prototyping the circuit. I decided to work with Haptic motors, because, I realised with servo motors, I would require more power supply, which would increase the weight. Instead, haptic motors seemed easier to work around. I coded the haptic motor like an LED. Initially, the `HIGH` and `LOW` setting did not work. I realised I couldn't directly connect a Haptic motor to digital pins like an LED, they need to be directly connected to power rails. So, I did so, and used 2N3904 transistors to control to current flow, so they the haptic motors would slow down on the `LOW` setting. 
 
+***
+Code for one of the bugs
+
+`const int buttonPin = 2;`
+
+`const int motorPin1 = 9;`
+
+`const int motorPin2 = 8;`
+
+`int buttonState = 0;`
+
+`int num = 0;`
+
+`int buttonPresses = 0;  `
+
+`void setup()`
+
+`{`
+
+  `pinMode(motorPin1, OUTPUT);`
+
+  `pinMode(motorPin2, OUTPUT);`
+
+  `pinMode(buttonPin, INPUT_PULLUP);`
+
+  `Serial.begin(9600);`
+
+`}`
+
+`void loop() {`
+
+  `int val1 = analogRead(0);`
+
+  `int val2 = analogRead(1);`
+
+  `buttonState = digitalRead(buttonPin);`
+
+  `Serial.println(val2);`
+
+  `delay(200);`
+
+  `num = val1 - val2;`
+
+  `if (buttonState == LOW) {`
+
+    `buttonPresses++;`
+
+    `Serial.println(buttonPresses);`
+
+    `}`
+  `// flap more toward the bug`
+
+  `if (buttonPresses % 2 == 0 && num < 0) { `
+
+    `digitalWrite(motorPin1, HIGH);`
+
+    `digitalWrite(motorPin2, HIGH);`
+
+    `} else if (buttonPresses % 2 != 0 && num < 0) {`
+
+  `// flap less away the bug`
+
+  `digitalWrite(motorPin1, LOW);`
+
+  `digitalWrite(motorPin2, HIGH);`
+
+    `} else if (buttonPresses % 2 == 0 && num > 0) {`
+
+      `digitalWrite(motorPin1, HIGH);`
+
+      `digitalWrite(motorPin2, HIGH);`
+
+    `} else {`
+
+      `digitalWrite(motorPin1, HIGH);`
+
+      `digitalWrite(motorPin2, LOW);`
+
+    `}`
+
+  `if (buttonPresses == 100) {`
+
+    `buttonPresses = 0;`
+
+  `}`
+
+`}`
+
+***
+Code for the other bug
+
+`const int ledPin1 = 12;`
+
+`const int ledPin2 = 11;`
+
+`void setup() {`
+
+  `// put your setup code here, to run once:`
+
+  `pinMode(ledPin1, OUTPUT);`
+
+  `pinMode(ledPin2, OUTPUT);`
+
+  `Serial.begin(9600);`
+
+`}`
+
+`void loop() {`
+
+  `// put your main code here, to run repeatedly:`
+
+  `digitalWrite(ledPin1, HIGH);`
+
+  `digitalWrite(ledPin2, HIGH);`
+
+`}`
+
 I initially coded it in such a manner, that the code would keep counting the number of button presses. If the number of button presses are even then the bug would move toward the other bug. If the number of button presses are odd then the bug would move away from the other bug. 
 The initial idea was that the Haptic motors would be used to move the bugs around. However, that wasn't possible because the bug was really heavy. So, instead I decided to move the wings of the bug.
 
