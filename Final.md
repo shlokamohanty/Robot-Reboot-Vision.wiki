@@ -15,7 +15,7 @@ Then I found this 3D model online, https://www.thingiverse.com/thing:3106990 , a
 After figuring out the communication between IR emitter photodiode and IR receiver photodiode, I started prototyping the circuit. I decided to work with Haptic motors, because, I realised with servo motors, I would require more power supply, which would increase the weight. Instead, haptic motors seemed easier to work around. I coded the haptic motor like an LED. Initially, the `HIGH` and `LOW` setting did not work. I realised I couldn't directly connect a Haptic motor to digital pins like an LED, they need to be directly connected to power rails. So, I did so, and used 2N3904 transistors to control to current flow, so they the haptic motors would slow down on the `LOW` setting. 
 
 I initially coded it in such a manner, that the code would keep counting the number of button presses. If the number of button presses are even then the bug would move toward the other bug. If the number of button presses are odd then the bug would move away from the other bug. 
-The initial idea was that the Haptic motors would be used to move the bugs around. The manner in which, I had planned the fabrication was the the IR emitters would be the bugs eyes, 
+The initial idea was that the Haptic motors would be used to move the bugs around. However, that wasn't possible because the bug was really heavy. So, instead I decided to move the wings of the bug.
 
 ![IMG_9763](https://github.com/user-attachments/assets/38c24fb5-d4c9-4737-a076-0fc5c643014b)
 ![IMG_9762](https://github.com/user-attachments/assets/b309aefe-a6b2-4be8-af24-51bd87af8bcb)
