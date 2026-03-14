@@ -139,3 +139,5 @@ The initial idea was that the Haptic motors would be used to move the bugs aroun
 ![IMG_9767](https://github.com/user-attachments/assets/3a366138-0704-4a17-83d2-e2c530f4fef8)
 
 [Youtube Documentation](https://youtu.be/Yu10kUXxr48)
+
+Reflection: I really enjoyed working on this midterm. I wish, I started working on it earlier so I could have had a finished project, but, I plan on developing my skills, and focus more on BEAM robotics.
